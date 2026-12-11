@@ -50,6 +50,6 @@ This assumes you have Valet installed and properly configured for your project. 
 
 - We're using RoachPHP here: https://roach-php.dev/docs/introduction
 
-- Check out Dan's original project on this: https://github.com/danieldevine/scrapedeep
+- Check out Dan's original project on this: https://github.com/danieldevine/scrapeheap
 
 - Here's a useful guide: https://codewithkyrian.com/p/roachphp-mastering-web-scraping-with-php
